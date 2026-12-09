@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunklanding_page_gem)?self.webpackChunklanding_page_gem:self.webpackChunklanding_page_gem=[]).push([[102],{2102:function(e,n){const a=document.getElementById("currentYear");n.default=function(){const e=(new Date).getFullYear();a.innerHTML!==`${e}`&&(a.innerHTML=e)}}}]);

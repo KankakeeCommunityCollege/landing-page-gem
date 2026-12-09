@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunklanding_page_gem)?self.webpackChunklanding_page_gem:self.webpackChunklanding_page_gem=[]).push([[143],{6143:function(e,a){const t=document.querySelectorAll("img[data-src]");a.default=function(){for(const e of t)e.src=e.getAttribute("data-src"),e.onload=()=>e.removeAttribute("data-src")}}}]);
